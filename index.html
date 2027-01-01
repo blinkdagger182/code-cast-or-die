@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100f17">
+  <meta name="description" content="Code (Cast or Die) is a fantasy deckbuilding roguelite from Risk Creatives. Draft your deck, cast your cards, and fight your way to the crown.">
+  <meta property="og:title" content="Code | Cast or Die">
+  <meta property="og:description" content="A fantasy deckbuilding roguelite from Risk Creatives.">
+  <meta property="og:image" content="https://blinkdagger182.github.io/code-cast-or-die/assets/kingdom.webp">
+  <title>Code | Cast or Die</title>
+  <link rel="icon" href="assets/icon.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#top" aria-label="Code home"><img src="assets/icon.webp" width="34" height="34" alt="">Code</a>
+      <nav aria-label="Main navigation">
+        <a href="#game">The game</a>
+        <a href="#gameplay">Gameplay</a>
+        <a class="nav-release" href="#release">Release</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">A fantasy deckbuilding roguelite</p>
+          <h1 id="hero-title"><img src="assets/wordmark.webp" width="1024" height="244" alt="Code — Cast or Die"></h1>
+          <p class="hero-lead">Build a deck that can carry you to the crown.</p>
+          <div class="actions">
+            <a class="button button-gold" href="#gameplay">See gameplay <span aria-hidden="true">↘</span></a>
+            <a class="button button-outline" href="#release">Mobile release</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-credit">A game by Risk Creatives</div>
+    </section>
+    <section class="game shell" id="game" aria-labelledby="game-title">
+      <div class="game-intro">
+        <p class="eyebrow">The game</p>
+        <h2 id="game-title">Every card has a cost.</h2>
+        <p>Choose a champion and climb through a kingdom of strange allies and dangerous rivals. Win fights, claim cards and relics, and build around the combinations that keep your run alive.</p>
+      </div>
+      <div class="features">
+        <article><h3>Choose your champion</h3><p>Each champion’s starting deck and passive shape the way you fight.</p></article>
+        <article><h3>Make the deck yours</h3><p>Draft rewards after battles and pair cards with relics that change what a good turn looks like.</p></article>
+        <article><h3>Push toward the crown</h3><p>Choose your route through shops, encounters, and boss fights as the run escalates.</p></article>
+      </div>
+    </section>
+    <section class="showcase" id="gameplay" aria-labelledby="gameplay-title">
+      <div class="shell showcase-inner">
+        <div class="showcase-copy">
+          <p class="eyebrow">Gameplay</p>
+          <h2 id="gameplay-title">See a run in motion.</h2>
+          <div class="scene-controls" aria-label="Gameplay scenes">
+            <button aria-pressed="true" aria-controls="gameplay-media" data-scene="combat">Combat <span aria-hidden="true">↗</span></button>
+            <button aria-pressed="false" aria-controls="gameplay-media" data-scene="encounter">Encounters <span aria-hidden="true">↗</span></button>
+            <button aria-pressed="false" aria-controls="gameplay-media" data-scene="home">Home screen <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="scene-caption" id="scene-caption" aria-live="polite">Draw a hand, then choose what to cast before the enemy takes its turn.</p>
+        </div>
+        <div class="phone" id="gameplay-media">
+          <video controls playsinline preload="none" poster="assets/new-card-draw.webp" src="assets/combat.mp4" aria-label="Silent gameplay clip showing cards being drawn"></video>
+        </div>
+      </div>
+    </section>
+    <section class="release" id="release" aria-labelledby="release-title">
+      <div class="shell release-inner">
+        <img src="assets/icon.webp" alt="" width="104" height="104" loading="lazy">
+        <p class="eyebrow">Mobile release</p>
+        <h2 id="release-title">Code is coming to mobile.</h2>
+        <p>In development for iOS and Android.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <span>Code · Risk Creatives</span>
+    <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="#top">Back to top ↑</a></nav>
+  </footer>
+</body>
+</html>
