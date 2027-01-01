@@ -113,3 +113,8 @@ nav a:hover, .footer a:hover { color: var(--paper); }
 .information p { margin-block: 12px; color: var(--muted); }
 .information p a, .information li a { color: var(--gold); text-decoration: underline; text-underline-offset: .2em; }
 .information .button { margin-top: 16px; }
+
+.trailer { border-bottom: 1px solid var(--line); background: radial-gradient(ellipse at 50% 55%, #241b31, #100f17 72%); }
+.trailer-inner { padding-block: clamp(58px, 9vw, 108px); }
+.trailer h2 { margin-bottom: clamp(22px, 4vw, 39px); }
+.trailer video { width: 100%; aspect-ratio: 16 / 9; background: #0b0a12; border: 1px solid var(--line); }
